@@ -1,0 +1,6 @@
+[project]
+name = "bambu"
+version = "0.1.0"
+description = "Parametric parts designed in code for a Bambu Lab A1"
+requires-python = ">=3.11"
+dependencies = ["build123d>=0.15"]

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr" class="viz-root">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>bambu</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<meta name="theme-color" content="#0b0b0b">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports": {"three": "./vendor/three.module.min.js"}}</script>
+</head>
+<body>
+<header>
+  <a href="./" class="brand"><img src="icons/icon-192.png" alt=""> bambu</a>
+  <span id="printer" class="chip"></span>
+</header>
+
+<main id="home">
+  <section class="tiles" id="tiles"></section>
+  <h2>Pièces</h2>
+  <section class="cards" id="cards"></section>
+  <h2>Historique des builds</h2>
+  <div class="table-wrap"><table id="history"><thead><tr>
+    <th>Quand</th><th>Pièce</th><th>Dimensions (mm)</th><th class="num">Volume</th><th class="num">PLA max</th><th class="num">Durée</th>
+  </tr></thead><tbody></tbody></table></div>
+</main>
+
+<main id="part" hidden>
+  <a href="#" class="back">← Tableau de bord</a>
+  <h1 id="p-title"></h1>
+  <p id="p-doc" class="muted"></p>
+  <div class="workshop">
+    <div class="viewer-box"><div id="viewer"></div><div id="viewer-msg" class="muted"></div></div>
+    <aside>
+      <form id="params"></form>
+      <div id="p-error" class="error" hidden></div>
+      <dl id="p-stats" class="stats"></dl>
+      <div id="p-fit" class="fit"></div>
+      <div class="downloads" id="p-dl"></div>
+    </aside>
+  </div>
+</main>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
